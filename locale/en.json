@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ralph loop",
+    "description": "Foreground fresh-agent loop: each round a clean worker, a bounded report between rounds, until the objective is reported complete, blocked, or the round limit is reached.",
+    "detail": "docs/DETAIL.md"
+  }
+}

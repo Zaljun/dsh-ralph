@@ -1,0 +1,6 @@
+[
+  { "toolCalls": [{ "name": "ralph", "arguments": { "objective": "E2E: two fresh rounds, then report done.", "maxRounds": 3 } }] },
+  { "toolCalls": [{ "name": "ralph_report", "arguments": { "status": "continue", "summary": "first round progress", "evidence": ["inspected the workspace"], "nextSteps": ["finish the remaining step"], "blocker": "" } }] },
+  { "toolCalls": [{ "name": "ralph_report", "arguments": { "status": "complete", "summary": "all done", "evidence": ["verified the result"], "nextSteps": [], "blocker": "" } }] },
+  { "text": "Ralph run finished." }
+]

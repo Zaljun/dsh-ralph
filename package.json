@@ -1,0 +1,36 @@
+{
+  "name": "@j3s5i3/dsh-ralph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Foreground fresh-agent Ralph loop for DSH 0.4: one immutable objective, one clean worker per round, a bounded report between rounds.",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./config": "./lib/config.js",
+    "./report": "./lib/report.js",
+    "./prompt": "./lib/prompt.js",
+    "./render": "./lib/render.js",
+    "./guard": "./lib/guard.js",
+    "./report-runtime": "./lib/report-runtime.js",
+    "./loop": "./lib/loop.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib/*.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "engines": { "dsh": "^0.4.0-rc.1" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/schemastery": "~3.21.0",
+    "@deepseek-ai/dsh-tools": "^0.4.0-rc.1",
+    "@deepseek-ai/dsh-subagent": "^0.4.0-rc.1",
+    "@deepseek-ai/dsh-error": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none \"tests/unit/*.test.mjs\"",
+    "test:unit": "node --test --test-isolation=none \"tests/unit/*.test.mjs\"",
+    "test:e2e": "powershell -NoProfile -ExecutionPolicy Bypass -File tests/e2e/run.ps1"
+  }
+}

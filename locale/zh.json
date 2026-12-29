@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ralph 循环",
+    "description": "前台全新智能体循环：每轮一个干净的工作者，轮间只传有界报告，直到目标被报告完成、阻塞或达到轮数上限。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
